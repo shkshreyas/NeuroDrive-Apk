@@ -1,0 +1,11 @@
+# EAS Build ignore file
+.expo/
+.git/
+*.log
+*.tmp
+android/
+ios/
+web-build/
+dist/
+*.jks
+*.keystore
